@@ -263,6 +263,12 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
   .bcase{grid-template-columns:1fr;gap:16px}
 }
 
+
+/* Hidden-until-media state: remove class "no-media" from <body> when the portrait and the proof wall have real files. */
+body.no-media .portrait{display:none}
+body.no-media .hero-grid{grid-template-columns:minmax(0,1fr)}
+body.no-media #gallery,body.no-media #gallery-ar{display:none}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -270,7 +276,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
-<body data-lang="en">
+<body data-lang="en" class="no-media">
 <header>
   <div class="wrap hdr">
     <a class="mark" href="#top" aria-label="Maged Kamel">
@@ -306,6 +312,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
           <h1 class="name">Maged <em>Kamel</em></h1>
           <p class="headline">I turn media budgets into <span>revenue you can measure.</span></p>
         </div>
+        <!-- PORTRAIT: hidden by body.no-media until the photo arrives -->
         <figure class="portrait" data-slot="portrait">
           <div class="media-ph"><span>MK</span><small>Portrait</small></div>
           <!-- photo: <img src="assets/portrait.jpg" alt="Maged Kamel"> -->
@@ -630,6 +637,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
     </div>
   </section>
 
+  <!-- PROOF WALL: hidden by body.no-media until screenshots and video arrive -->
   <section class="block" id="gallery">
     <div class="wrap">
       <div class="sec-head">
@@ -672,7 +680,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="sec-num">06 — Toolkit</span>
+          <span class="sec-num">05 — Toolkit</span>
           <h2 class="sec-title">What I <em>work in</em>.</h2>
         </div>
         <p class="sec-intro">I still open the accounts myself. Strategy is worth little if the person setting the bid strategy has never built the tracking.</p>
@@ -708,7 +716,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 
   <section class="block contact" id="contact">
     <div class="wrap">
-      <span class="sec-num">07 — Contact</span>
+      <span class="sec-num">06 — Contact</span>
       <h2>Let's put a number on <em>the next one</em>.</h2>
       <div class="links">
         <a href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener">
@@ -1013,6 +1021,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
     </div>
   </section>
 
+  <!-- PROOF WALL (AR): hidden by body.no-media until screenshots and video arrive -->
   <section class="block" id="gallery-ar">
     <div class="wrap">
       <div class="sec-head">
@@ -1055,7 +1064,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="sec-num">٠٦ — الأدوات</span>
+          <span class="sec-num">٠٥ — الأدوات</span>
           <h2 class="sec-title">ما <em>أعمل به</em>.</h2>
         </div>
         <p class="sec-intro">ما زلت أفتح الحسابات بنفسي. الاستراتيجية لا تساوي كثيرًا لو اللي بيحدد المزايدة لم يبنِ التتبع بيده.</p>
@@ -1073,7 +1082,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 
   <section class="block contact" id="contact-ar">
     <div class="wrap">
-      <span class="sec-num">٠٧ — تواصل</span>
+      <span class="sec-num">٠٦ — تواصل</span>
       <h2>لنضع رقمًا <em>للخطوة القادمة</em>.</h2>
       <div class="links">
         <a href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener"><span class="lab">لينكدإن</span><span class="val">/in/magedkamel</span></a>
