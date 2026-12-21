@@ -268,6 +268,9 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 body.no-media .portrait{display:none}
 body.no-media .hero-grid{grid-template-columns:minmax(0,1fr)}
 body.no-media #gallery,body.no-media #gallery-ar{display:none}
+body.no-media .bcase .media{display:none}
+body.no-media .bcase{grid-template-columns:minmax(0,1fr)}
+body.no-media .bcase p{max-width:60ch}
 
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -565,7 +568,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-upscaley">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">01</span><span class="bcase-tag">Founder &amp; CEO</span></div>
+            <div class="bcase-top"><span class="bcase-tag">Founder &amp; CEO</span></div>
             <h3>Upscaley</h3>
             <p>The performance agency. Media buying, creative strategy, CRO and lifecycle systems for brands across MENA, run on unit economics rather than impressions. On client accounts in 2026: 7.4x ROAS on Meta (EGP 406K spend into 3.00M) and 20.1x on Google (EGP 102.7K into 2.07M), plus an e-commerce account at EGP 15.78M in sales across 29.9K orders.</p>
             <ul class="bcase-facts"><li>Founded 2016</li><li>Cairo · MENA</li><li>Meta · Google · TikTok</li><li>Creative + CRO + lifecycle</li></ul>
@@ -579,7 +582,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-nevora">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">02</span><span class="bcase-tag">Co-owner</span></div>
+            <div class="bcase-top"><span class="bcase-tag">Co-owner</span></div>
             <h3>Nevora Cosmo</h3>
             <p>A skincare and personal-care brand. I built the commercial side end to end: the product catalogue shot in house, the pricing and bundles, the bilingual English–Arabic Shopify storefront, product pages with reviews, and the buy-two-get-one offer that runs the store.</p>
             <ul class="bcase-facts"><li>Cosmetics · Egypt</li><li>Shopify · AR + EN</li><li>Catalogue photography</li><li>Offers &amp; pricing</li></ul>
@@ -593,7 +596,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-lumera">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">03</span><span class="bcase-tag">Owner</span></div>
+            <div class="bcase-top"><span class="bcase-tag">Owner</span></div>
             <h3>Lumera</h3>
             <p>A lighting brand: 3D-printed and decorative lamps, floor and table lamps, 100+ products. Rebuilt as an English-first store with an Arabic switcher, square product photography so the grid lines up, and a review set written product by product.</p>
             <ul class="bcase-facts"><li>Lighting · Egypt</li><li>100+ products</li><li>English-first, Arabic switcher</li><li>Easy Orders storefront</li></ul>
@@ -607,7 +610,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-flexroll">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">04</span><span class="bcase-tag">Co-owner</span></div>
+            <div class="bcase-top"><span class="bcase-tag">Co-owner</span></div>
             <h3>Flex Roll</h3>
             <p>A factory in Obour supplying retail: thermal barcode label paper, cashier and Fawry rolls, resin and wax ribbons. I built the B2B sales motion around it — roll-area pricing the team quotes from, a deposit-and-delivery flow, and the sales script the agents work from.</p>
             <ul class="bcase-facts"><li>Factory · Obour, Egypt</li><li>Barcode labels · rolls · ribbons</li><li>B2B quoting &amp; delivery</li><li>Sales team script</li></ul>
@@ -621,7 +624,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-flexcode">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">05</span><span class="bcase-tag">Founder</span></div>
+            <div class="bcase-top"><span class="bcase-tag">Founder</span></div>
             <h3>Flex Code</h3>
             <p>A web studio building websites and online stores — Shopify, WordPress and custom-coded — for companies that need a storefront that sells rather than a brochure. Design, hosting, domain, SEO and the marketing stack, delivered as one package.</p>
             <ul class="bcase-facts"><li>Websites &amp; stores</li><li>Shopify · WordPress · custom</li><li>Design + hosting + SEO</li></ul>
@@ -949,7 +952,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-upscaley-ar">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">٠١</span><span class="bcase-tag">مؤسس ورئيس تنفيذي</span></div>
+            <div class="bcase-top"><span class="bcase-tag">مؤسس ورئيس تنفيذي</span></div>
             <h3>أبسكالي</h3>
             <p>وكالة الأداء. شراء إعلامي واستراتيجية كرياتيف وتحسين تحويل ومنظومات دورة حياة لبراندات في الشرق الأوسط، مبنية على اقتصاديات الوحدة لا على المشاهدات. على حسابات العملاء في ٢٠٢٦: عائد ٧.٤ ضعف على ميتا (٤٠٦ ألف ج.م → ٣ مليون) و٢٠.١ ضعف على جوجل (١٠٢.٧ ألف → ٢.٠٧ مليون)، وحساب تجارة إلكترونية بـ ١٥.٧٨ مليون ج.م مبيعات و٢٩.٩ ألف طلب.</p>
             <ul class="bcase-facts"><li>تأسست ٢٠١٦</li><li>القاهرة · الشرق الأوسط</li><li>ميتا · جوجل · تيك توك</li><li>كرياتيف وتحويل ودورة حياة</li></ul>
@@ -963,7 +966,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-nevora-ar">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">٠٢</span><span class="bcase-tag">شريك مالك</span></div>
+            <div class="bcase-top"><span class="bcase-tag">شريك مالك</span></div>
             <h3>نيفورا كوزمو</h3>
             <p>براند عناية بالبشرة والعناية الشخصية. بنيت الجانب التجاري من أوله لآخره: كتالوج المنتجات المصوَّر داخليًا، التسعير والباندلات، متجر شوبيفاي ثنائي اللغة عربي–إنجليزي، صفحات منتج بالمراجعات، وعرض «اشتري اتنين والتالت هدية» اللي شغّال على المتجر.</p>
             <ul class="bcase-facts"><li>مستحضرات تجميل · مصر</li><li>شوبيفاي · عربي وإنجليزي</li><li>تصوير الكتالوج</li><li>عروض وتسعير</li></ul>
@@ -977,7 +980,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-lumera-ar">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">٠٣</span><span class="bcase-tag">مالك</span></div>
+            <div class="bcase-top"><span class="bcase-tag">مالك</span></div>
             <h3>لوميرا</h3>
             <p>براند إضاءة: أباجورات مطبوعة ثلاثية الأبعاد وديكورية، وأباجورات أرضية وطاولة، أكثر من ١٠٠ منتج. أُعيد بناؤه كمتجر إنجليزي أولًا مع مبدّل عربي، وتصوير مربّع يخلّي شبكة المنتجات مستوية، ومراجعات مكتوبة منتج بمنتج.</p>
             <ul class="bcase-facts"><li>إضاءة · مصر</li><li>أكثر من ١٠٠ منتج</li><li>إنجليزي أولًا ومبدّل عربي</li><li>متجر Easy Orders</li></ul>
@@ -991,7 +994,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-flexroll-ar">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">٠٤</span><span class="bcase-tag">شريك مالك</span></div>
+            <div class="bcase-top"><span class="bcase-tag">شريك مالك</span></div>
             <h3>فليكس رول</h3>
             <p>مصنع في العبور يخدم التجزئة: ورق باركود حراري، بكر كاشير وفوري، وبكر ريزن وواكس. بنيت حركة البيع للشركات حواليه: تسعير بالمساحة الفريق بيقتبس بيه، وإجراء عربون وتسليم، والسكريبت اللي بيشتغل بيه فريق البيع.</p>
             <ul class="bcase-facts"><li>مصنع · العبور، مصر</li><li>باركود · بكر · ريبون</li><li>تسعير وتسليم للشركات</li><li>سكريبت فريق البيع</li></ul>
@@ -1005,7 +1008,7 @@ body.no-media #gallery,body.no-media #gallery-ar{display:none}
 
         <article class="bcase rv" id="b-flexcode-ar">
           <div class="bcase-copy">
-            <div class="bcase-top"><span class="bcase-num">٠٥</span><span class="bcase-tag">مؤسس</span></div>
+            <div class="bcase-top"><span class="bcase-tag">مؤسس</span></div>
             <h3>فليكس كود</h3>
             <p>استوديو ويب يبني مواقع ومتاجر — شوبيفاي وووردبريس وبرمجة خاصة — لشركات محتاجة واجهة تبيع مش بروشور. تصميم واستضافة ودومين وSEO ومنظومة التسويق في باكدج واحد.</p>
             <ul class="bcase-facts"><li>مواقع ومتاجر</li><li>شوبيفاي · ووردبريس · برمجة خاصة</li><li>تصميم + استضافة + SEO</li></ul>
