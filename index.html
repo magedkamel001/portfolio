@@ -250,17 +250,18 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 .bcase-link:hover{border-color:var(--orange)}
 .media{margin:0;aspect-ratio:16/10;border:1px solid var(--line);background:linear-gradient(150deg,rgba(59,123,255,.14),rgba(255,107,44,.10));position:relative;overflow:hidden;border-radius:4px}
 .media img,.media video,.media iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
-.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.tile{position:relative;margin:0;background:var(--ink-2);overflow:hidden}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.tile{position:relative;margin:0;background:var(--ink-2);border:1px solid rgba(255,255,255,.09);overflow:hidden}
 .tile.wide{grid-column:span 2}
-.tile .ph{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--ink-2);display:block}
-.tile.certs .ph{aspect-ratio:21/9}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border:0;display:block}
-.tile.tall img{object-fit:cover}
+.tile .ph{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--ink-3);display:block}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;border:0;display:block}
+.tile.tall .ph{aspect-ratio:4/5}
+.tile.tall img{object-position:center center}
 .tile.certs{grid-column:span 4}
-@media(max-width:980px){.tile.certs{grid-column:span 2}}
-.tile figcaption{position:static;padding:10px 12px 13px;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:rgba(246,243,236,.6);border-top:1px solid rgba(255,255,255,.09)}
-@media(max-width:980px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tile.certs .ph{aspect-ratio:auto;background:var(--paper)}
+.tile.certs img{position:static;width:100%;height:auto;object-fit:fill}
+.tile figcaption{position:static;padding:10px 12px 12px;font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:rgba(246,243,236,.62);border-top:1px solid rgba(255,255,255,.09)}
+@media(max-width:980px){.gal{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile.certs{grid-column:span 2}}
 @media(max-width:860px){
   .hero-grid{display:flex;flex-direction:column;gap:0}
   .portrait{order:-1;width:100%;max-width:none;height:auto;aspect-ratio:16/9;margin:0 0 24px}
