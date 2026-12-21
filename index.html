@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Maged Kamel — Performance Marketing Leader</title>
-<meta name="description" content="Maged Kamel — Head of Digital Marketing at Shopee, founder of Upscaley. Eleven years of turning media budgets into measurable revenue across MENA, the Gulf and the US.">
+<meta name="description" content="Maged Kamel — Head of Digital Marketing at Shopee, founder of Upscaley. Twelve years of turning media budgets into measurable revenue across MENA, the Gulf and the US.">
 <meta property="og:title" content="Maged Kamel — Performance Marketing Leader">
-<meta property="og:description" content="Eleven years of turning media budgets into measurable revenue. Head of Digital Marketing at Shopee. Founder of Upscaley.">
+<meta property="og:description" content="Twelve years of turning media budgets into measurable revenue. Head of Digital Marketing at Shopee. Founder of Upscaley.">
 <meta property="og:type" content="profile">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1628'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23F6F3EC' text-anchor='middle'%3EMK%3C/text%3E%3Ccircle cx='52' cy='16' r='4' fill='%23FF6B2C'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -227,6 +227,42 @@ h2.sec-title em{font-style:italic;color:var(--orange)}
 footer{border-top:1px solid var(--line);padding:26px 0 40px;color:#8194AC;font-size:12.5px;letter-spacing:.04em}
 footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
+
+/* hero portrait + media slots + business cases + gallery */
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(150px,16vw,238px);gap:clamp(18px,3vw,44px);align-items:stretch}
+.portrait{margin:0;height:100%;min-height:240px;border:1px solid var(--line);background:linear-gradient(160deg,rgba(59,123,255,.18),rgba(255,107,44,.12));position:relative;overflow:hidden;border-radius:4px}
+.portrait img,.portrait video{width:100%;height:100%;object-fit:cover;display:block}
+.media-ph{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:14px 16px}
+.media-ph:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 1px,transparent 1px 9px);pointer-events:none}
+.media-ph span{font-family:var(--serif);font-size:clamp(26px,3vw,42px);line-height:1;color:rgba(246,243,236,.5);position:relative}
+.media-ph small{font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:rgba(246,243,236,.45);position:relative}
+.portrait .media-ph span{font-size:clamp(32px,3.6vw,50px)}
+.bcases{border-top:1px solid var(--line)}
+.bcase{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:clamp(18px,3.4vw,54px);padding:clamp(28px,3.6vw,48px) 0;border-bottom:1px solid var(--line);align-items:center}
+.bcase-top{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.bcase-num{font-size:12px;letter-spacing:.22em;color:var(--orange)}
+.bcase-tag{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:#8194AC;border:1px solid var(--line);border-radius:999px;padding:4px 11px}
+.bcase h3{font-family:var(--serif);font-size:clamp(28px,3.4vw,44px);line-height:1;margin-bottom:12px}
+.bcase p{color:#B9C5D6;font-size:15.5px;font-weight:300;max-width:46ch}
+.bcase-facts{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.bcase-facts li{font-size:12.5px;letter-spacing:.04em;color:#C3CDDC;border:1px solid var(--line);border-radius:4px;padding:5px 10px;background:rgba(255,255,255,.03)}
+.bcase-link{display:inline-flex;align-items:center;gap:8px;margin-top:18px;font-size:13.5px;letter-spacing:.04em;color:var(--orange);border-bottom:1px solid rgba(255,107,44,.4);padding-bottom:3px}
+.bcase-link:hover{border-color:var(--orange)}
+.media{margin:0;aspect-ratio:16/10;border:1px solid var(--line);background:linear-gradient(150deg,rgba(59,123,255,.14),rgba(255,107,44,.10));position:relative;overflow:hidden;border-radius:4px}
+.media img,.media video,.media iframe{width:100%;height:100%;object-fit:cover;border:0;display:block}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.tile{position:relative;margin:0;background:var(--ink);overflow:hidden;aspect-ratio:4/3}
+.tile.wide{grid-column:span 2}
+.tile.video:after{content:"";position:absolute;left:50%;top:50%;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;border:1px solid rgba(246,243,236,.5);background:rgba(10,22,40,.35)}
+.tile img,.tile video,.tile iframe{width:100%;height:100%;object-fit:cover;border:0;display:block;position:relative;z-index:1}
+.tile figcaption{position:absolute;left:0;right:0;bottom:0;padding:12px 14px;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:rgba(246,243,236,.72);z-index:2;background:linear-gradient(transparent,rgba(10,22,40,.78))}
+@media(max-width:980px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){
+  .hero-grid{display:flex;flex-direction:column;gap:0}
+  .portrait{order:-1;width:100%;max-width:none;height:auto;aspect-ratio:16/9;margin:0 0 24px}
+  .bcase{grid-template-columns:1fr;gap:16px}
+}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -265,15 +301,23 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
         <span class="pill">Performance marketing</span>
         <span>Cairo, Egypt · working across MENA, the Gulf and the US</span>
       </div>
-      <h1 class="name">Maged <em>Kamel</em></h1>
-      <p class="headline">I turn media budgets into <span>revenue you can measure.</span></p>
-      <p class="lede">Head of Digital Marketing at <b>Shopee</b>. Founder of <b>Upscaley</b>. Eleven years building acquisition engines for e-commerce, retail, healthcare and pharma brands — from a first ad account to <b>$500K a month</b> in spend, and from a two-person team to <b>80+ marketers</b>.</p>
+      <div class="hero-grid">
+        <div>
+          <h1 class="name">Maged <em>Kamel</em></h1>
+          <p class="headline">I turn media budgets into <span>revenue you can measure.</span></p>
+        </div>
+        <figure class="portrait" data-slot="portrait">
+          <div class="media-ph"><span>MK</span><small>Portrait</small></div>
+          <!-- photo: <img src="assets/portrait.jpg" alt="Maged Kamel"> -->
+        </figure>
+      </div>
+      <p class="lede">Head of Digital Marketing at <b>Shopee</b>. Founder of <b>Upscaley</b>. Twelve years building acquisition engines for e-commerce, retail, healthcare and pharma brands — from a first ad account to <b>$500K a month</b> in spend, and from a two-person team to <b>80+ marketers</b>.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#work">See the work <span aria-hidden="true">→</span></a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener">LinkedIn</a>
       </div>
       <div class="stats">
-        <div class="stat rv"><div class="n">11<i>yrs</i></div><div class="k">In performance and digital marketing since 2015</div></div>
+        <div class="stat rv"><div class="n">12<i>yrs</i></div><div class="k">Across agency, brand and marketplace teams</div></div>
         <div class="stat rv"><div class="n">$36<i>M</i></div><div class="k">Monthly sales contributed to through growth leadership</div></div>
         <div class="stat rv"><div class="n">$500<i>K</i></div><div class="k">Largest monthly media budget managed</div></div>
         <div class="stat rv"><div class="n">80<i>+</i></div><div class="k">Marketers led, hired and mentored</div></div>
@@ -401,7 +445,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
       <div class="sec-head">
         <div>
           <span class="sec-num">02 — Experience</span>
-          <h2 class="sec-title">Eleven years, <em>one line</em> of work.</h2>
+          <h2 class="sec-title">Twelve years, <em>one line</em> of work.</h2>
         </div>
         <p class="sec-intro">Marketplaces, logistics, retail, pharma, engineering and telecoms. Same job at every stop: find where the money leaks, fix the funnel, then scale what works.</p>
       </div>
@@ -501,41 +545,125 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
   </section>
 
   <section class="block" id="businesses">
-    <div class="wrap on-dark">
+    <div class="wrap">
       <div class="sec-head">
         <div>
           <span class="sec-num">04 — Businesses</span>
           <h2 class="sec-title">What I <em>build</em>.</h2>
         </div>
-        <p class="sec-intro">Beyond client work, I run and build companies of my own: an agency, a web studio, two consumer brands and a platform in progress.</p>
+        <p class="sec-intro">Five companies I run or own. Each one is a working business, not a side project: I set the numbers, the offer and the team, and I stay on the account.</p>
       </div>
 
-      <div class="biz">
-        <article class="biz-card rv">
-          <div class="top"><h3>Upscaley</h3><span class="tag">Founder &amp; CEO</span></div>
-          <p>A performance marketing agency for brands across MENA. Media buying, creative strategy, conversion optimisation and lifecycle systems, measured by revenue impact rather than reach.</p>
-          <div class="meta">Founded 2016 · Cairo · upscaley.agency</div>
+      <div class="bcases">
+
+        <article class="bcase rv" id="b-upscaley">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">01</span><span class="bcase-tag">Founder &amp; CEO</span></div>
+            <h3>Upscaley</h3>
+            <p>The performance agency. Media buying, creative strategy, CRO and lifecycle systems for brands across MENA, run on unit economics rather than impressions. On client accounts in 2026: 7.4x ROAS on Meta (EGP 406K spend into 3.00M) and 20.1x on Google (EGP 102.7K into 2.07M), plus an e-commerce account at EGP 15.78M in sales across 29.9K orders.</p>
+            <ul class="bcase-facts"><li>Founded 2016</li><li>Cairo · MENA</li><li>Meta · Google · TikTok</li><li>Creative + CRO + lifecycle</li></ul>
+            <a class="bcase-link" href="https://upscaley.agency" target="_blank" rel="noopener">upscaley.agency <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="media" data-slot="upscaley">
+            <div class="media-ph"><span>Upscaley</span><small>Dashboards · accounts · creative</small></div>
+            <!-- drop media here: <img src="assets/upscaley.jpg" alt=""> | <video src="assets/upscaley.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv">
-          <div class="top"><h3>Flex Code</h3><span class="tag">Websites &amp; stores</span></div>
-          <p>Websites and online stores — Shopify, WordPress and custom-coded — built for companies that need a storefront that converts, not a brochure.</p>
-          <div class="meta">Cairo · contact.flexcodey.site</div>
+
+        <article class="bcase rv" id="b-nevora">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">02</span><span class="bcase-tag">Co-owner</span></div>
+            <h3>Nevora Cosmo</h3>
+            <p>A skincare and personal-care brand. I built the commercial side end to end: the product catalogue shot in house, the pricing and bundles, the bilingual English–Arabic Shopify storefront, product pages with reviews, and the buy-two-get-one offer that runs the store.</p>
+            <ul class="bcase-facts"><li>Cosmetics · Egypt</li><li>Shopify · AR + EN</li><li>Catalogue photography</li><li>Offers &amp; pricing</li></ul>
+            <a class="bcase-link" href="https://nevoracosmo.com" target="_blank" rel="noopener">nevoracosmo.com <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="media" data-slot="nevora">
+            <div class="media-ph"><span>Nevora</span><small>Catalogue · storefront · offer</small></div>
+            <!-- drop media here: <img src="assets/nevora.jpg" alt=""> | <video src="assets/nevora.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv">
-          <div class="top"><h3>Nevora Cosmo</h3><span class="tag">Cosmetics</span></div>
-          <p>Skincare and personal-care brand with a bilingual English–Arabic storefront: product range, photography, pricing and the buy-two-get-one offer built end to end.</p>
-          <div class="meta">Egypt · nevoracosmo.com</div>
+
+        <article class="bcase rv" id="b-lumera">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">03</span><span class="bcase-tag">Owner</span></div>
+            <h3>Lumera</h3>
+            <p>A lighting brand: 3D-printed and decorative lamps, floor and table lamps, 100+ products. Rebuilt as an English-first store with an Arabic switcher, square product photography so the grid lines up, and a review set written product by product.</p>
+            <ul class="bcase-facts"><li>Lighting · Egypt</li><li>100+ products</li><li>English-first, Arabic switcher</li><li>Easy Orders storefront</li></ul>
+            <a class="bcase-link" href="https://lumeralighting.shop" target="_blank" rel="noopener">lumeralighting.shop <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="media" data-slot="lumera">
+            <div class="media-ph"><span>Lumera</span><small>Storefront · product grid</small></div>
+            <!-- drop media here: <img src="assets/lumera.jpg" alt=""> | <video src="assets/lumera.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv">
-          <div class="top"><h3>Lumera</h3><span class="tag">Lighting</span></div>
-          <p>Lighting brand selling 3D-printed and decorative lamps, rebuilt as an English-first store with an Arabic switcher and a catalogue of 100+ products.</p>
-          <div class="meta">Egypt · lumeralighting.shop</div>
+
+        <article class="bcase rv" id="b-flexroll">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">04</span><span class="bcase-tag">Co-owner</span></div>
+            <h3>Flex Roll</h3>
+            <p>A factory in Obour supplying retail: thermal barcode label paper, cashier and Fawry rolls, resin and wax ribbons. I built the B2B sales motion around it — roll-area pricing the team quotes from, a deposit-and-delivery flow, and the sales script the agents work from.</p>
+            <ul class="bcase-facts"><li>Factory · Obour, Egypt</li><li>Barcode labels · rolls · ribbons</li><li>B2B quoting &amp; delivery</li><li>Sales team script</li></ul>
+            <a class="bcase-link" href="https://www.facebook.com/flexrollfactory" target="_blank" rel="noopener">Flex Roll Factory <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="media" data-slot="flexroll">
+            <div class="media-ph"><span>Flex Roll</span><small>Factory · labels · rolls</small></div>
+            <!-- drop media here: <img src="assets/flexroll.jpg" alt=""> | <video src="assets/flexroll.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv" style="grid-column:1/-1">
-          <div class="top"><h3>Sanad</h3><span class="tag">In build</span></div>
-          <p>An Islamic car-installment marketplace connecting buyers, car sellers and financing companies, with a fixed markup per term instead of interest — no down payment required, no late-payment penalty. Buyer, seller and admin dashboards, Arabic and English.</p>
-          <div class="meta">2026 · product, design and build</div>
+
+        <article class="bcase rv" id="b-flexcode">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">05</span><span class="bcase-tag">Founder</span></div>
+            <h3>Flex Code</h3>
+            <p>A web studio building websites and online stores — Shopify, WordPress and custom-coded — for companies that need a storefront that sells rather than a brochure. Design, hosting, domain, SEO and the marketing stack, delivered as one package.</p>
+            <ul class="bcase-facts"><li>Websites &amp; stores</li><li>Shopify · WordPress · custom</li><li>Design + hosting + SEO</li></ul>
+            <a class="bcase-link" href="https://contact.flexcodey.site" target="_blank" rel="noopener">flexcodey.site <span aria-hidden="true">→</span></a>
+          </div>
+          <figure class="media" data-slot="flexcode">
+            <div class="media-ph"><span>Flex Code</span><small>Store builds · sites</small></div>
+            <!-- drop media here: <img src="assets/flexcode.jpg" alt=""> | <video src="assets/flexcode.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-num">05 — Proof</span>
+          <h2 class="sec-title">The work, <em>in screens</em>.</h2>
+        </div>
+        <p class="sec-intro">Account dashboards, storefronts, product shoots and the ads themselves. This wall fills as material comes in.</p>
+      </div>
+      <div class="gal">
+        <figure class="tile" data-slot="tile-01">
+          <div class="media-ph"><span>01</span><small>Meta Ads · account dashboard</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-02">
+          <div class="media-ph"><span>02</span><small>Google Ads · Performance Max</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-03">
+          <div class="media-ph"><span>03</span><small>Shopify · store analytics</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-04">
+          <div class="media-ph"><span>04</span><small>Backyard-Sale · orders</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-05">
+          <div class="media-ph"><span>05</span><small>Nevora · product shoot</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-06">
+          <div class="media-ph"><span>06</span><small>Lumera · storefront</small></div>
+        </figure>
+        <figure class="tile video" data-slot="tile-07">
+          <div class="media-ph"><span>07</span><small>Ad creative · video</small></div>
+        </figure>
+        <figure class="tile video" data-slot="tile-08">
+          <div class="media-ph"><span>08</span><small>Brand film · video</small></div>
+        </figure>
       </div>
     </div>
   </section>
@@ -544,7 +672,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="sec-num">05 — Toolkit</span>
+          <span class="sec-num">06 — Toolkit</span>
           <h2 class="sec-title">What I <em>work in</em>.</h2>
         </div>
         <p class="sec-intro">I still open the accounts myself. Strategy is worth little if the person setting the bid strategy has never built the tracking.</p>
@@ -580,7 +708,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 
   <section class="block contact" id="contact">
     <div class="wrap">
-      <span class="sec-num">06 — Contact</span>
+      <span class="sec-num">07 — Contact</span>
       <h2>Let's put a number on <em>the next one</em>.</h2>
       <div class="links">
         <a href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener">
@@ -614,15 +742,23 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
         <span class="pill">تسويق أداء</span>
         <span>القاهرة، مصر · أعمل في مصر والخليج وأمريكا</span>
       </div>
-      <h1 class="name">ماجد <em>كامل</em></h1>
-      <p class="headline">أحوّل ميزانيات الإعلانات إلى <span>إيرادات يمكن قياسها.</span></p>
-      <p class="lede">مدير التسويق الرقمي في <b>شوبي (Shopee)</b>. مؤسس <b>أبسكالي</b>. أحد عشر عامًا في بناء منظومات جذب العملاء لمتاجر التجزئة والتجارة الإلكترونية والصيدليات — من أول حساب إعلاني إلى <b>٥٠٠ ألف دولار</b> شهريًا، ومن فريق من شخصين إلى <b>أكثر من ٨٠</b> مسوّقًا.</p>
+      <div class="hero-grid">
+        <div>
+          <h1 class="name">ماجد <em>كامل</em></h1>
+          <p class="headline">أحوّل ميزانيات الإعلانات إلى <span>إيرادات يمكن قياسها.</span></p>
+        </div>
+        <figure class="portrait" data-slot="portrait">
+          <div class="media-ph"><span>MK</span><small>صورة</small></div>
+          <!-- photo: <img src="assets/portrait.jpg" alt="Maged Kamel"> -->
+        </figure>
+      </div>
+      <p class="lede">مدير التسويق الرقمي في <b>شوبي (Shopee)</b>. مؤسس <b>أبسكالي</b>. اثنا عشر عامًا في بناء منظومات جذب العملاء لمتاجر التجزئة والتجارة الإلكترونية والصيدليات — من أول حساب إعلاني إلى <b>٥٠٠ ألف دولار</b> شهريًا، ومن فريق من شخصين إلى <b>أكثر من ٨٠</b> مسوّقًا.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#work">شاهد الأعمال <span aria-hidden="true">←</span></a>
         <a class="btn btn-ghost" href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener">لينكدإن</a>
       </div>
       <div class="stats">
-        <div class="stat rv"><div class="n">١١<i>سنة</i></div><div class="k">في تسويق الأداء والتسويق الرقمي منذ ٢٠١٥</div></div>
+        <div class="stat rv"><div class="n">١٢<i>سنة</i></div><div class="k">بين الوكالة والبراند والأسواق الإلكترونية</div></div>
         <div class="stat rv"><div class="n">٣٦<i>مليون دولار</i></div><div class="k">مبيعات شهرية ساهمت فيها من خلال قيادة النمو</div></div>
         <div class="stat rv"><div class="n">٥٠٠<i>ألف دولار</i></div><div class="k">أكبر ميزانية إعلانية شهرية أدرتها</div></div>
         <div class="stat rv"><div class="n">+٨٠</div><div class="k">مسوّقًا دربتهم و قدتهم</div></div>
@@ -732,7 +868,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
       <div class="sec-head">
         <div>
           <span class="sec-num">٠٢ — الخبرة</span>
-          <h2 class="sec-title">أحد عشر عامًا، <em>خط عمل واحد</em>.</h2>
+          <h2 class="sec-title">اثنا عشر عامًا، <em>خط عمل واحد</em>.</h2>
         </div>
         <p class="sec-intro">أسواق إلكترونية، لوجستيات، تجزئة، صيدليات، صناعة، واتصالات. نفس المهمة في كل محطة: اعرف فين يتسرّب المال، صلّح المسار، ثم كبّر ما ينجح.</p>
       </div>
@@ -798,35 +934,119 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
           <span class="sec-num">٠٤ — شركاتي</span>
           <h2 class="sec-title">ما <em>أبنيه</em>.</h2>
         </div>
-        <p class="sec-intro">بعيدًا عن شغل العملاء، أدير وأبني شركات خاصة بي: وكالة، واستوديو ويب، وبراندين تجاريين، ومنصة تحت الإنشاء.</p>
+        <p class="sec-intro">خمس شركات أديرها أو أملكها. كل واحدة شغل حقيقي مش مشروع جانبي: أنا اللي بيحدد الأرقام والعرض والفريق، وبفضل ماسك الحساب.</p>
       </div>
 
-      <div class="biz">
-        <article class="biz-card rv">
-          <div class="top"><h3>أبسكالي</h3><span class="tag">مؤسس ورئيس تنفيذي</span></div>
-          <p>وكالة تسويق أداء لبراندات في الشرق الأوسط. شراء إعلامي، استراتيجية كرياتيف، تحسين تحويل، ومنظومات دورة حياة — تُقاس بأثرها على الإيراد لا على الوصول.</p>
-          <div class="meta">تأسست ٢٠١٦ · القاهرة · upscaley.agency</div>
+      <div class="bcases">
+
+        <article class="bcase rv" id="b-upscaley-ar">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">٠١</span><span class="bcase-tag">مؤسس ورئيس تنفيذي</span></div>
+            <h3>أبسكالي</h3>
+            <p>وكالة الأداء. شراء إعلامي واستراتيجية كرياتيف وتحسين تحويل ومنظومات دورة حياة لبراندات في الشرق الأوسط، مبنية على اقتصاديات الوحدة لا على المشاهدات. على حسابات العملاء في ٢٠٢٦: عائد ٧.٤ ضعف على ميتا (٤٠٦ ألف ج.م → ٣ مليون) و٢٠.١ ضعف على جوجل (١٠٢.٧ ألف → ٢.٠٧ مليون)، وحساب تجارة إلكترونية بـ ١٥.٧٨ مليون ج.م مبيعات و٢٩.٩ ألف طلب.</p>
+            <ul class="bcase-facts"><li>تأسست ٢٠١٦</li><li>القاهرة · الشرق الأوسط</li><li>ميتا · جوجل · تيك توك</li><li>كرياتيف وتحويل ودورة حياة</li></ul>
+            <a class="bcase-link" href="https://upscaley.agency" target="_blank" rel="noopener">upscaley.agency <span aria-hidden="true">←</span></a>
+          </div>
+          <figure class="media" data-slot="upscaley">
+            <div class="media-ph"><span>Upscaley</span><small>لوحات · حسابات · كرياتيف</small></div>
+            <!-- drop media here: <img src="assets/upscaley.jpg" alt=""> | <video src="assets/upscaley.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv">
-          <div class="top"><h3>فليكس كود</h3><span class="tag">مواقع ومتاجر</span></div>
-          <p>مواقع ومتاجر إلكترونية — شوبيفاي وووردبريس وبرمجة خاصة — لشركات تحتاج واجهة تبيع فعلًا، لا مجرد بروشور.</p>
-          <div class="meta">القاهرة · contact.flexcodey.site</div>
+
+        <article class="bcase rv" id="b-nevora-ar">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">٠٢</span><span class="bcase-tag">شريك مالك</span></div>
+            <h3>نيفورا كوزمو</h3>
+            <p>براند عناية بالبشرة والعناية الشخصية. بنيت الجانب التجاري من أوله لآخره: كتالوج المنتجات المصوَّر داخليًا، التسعير والباندلات، متجر شوبيفاي ثنائي اللغة عربي–إنجليزي، صفحات منتج بالمراجعات، وعرض «اشتري اتنين والتالت هدية» اللي شغّال على المتجر.</p>
+            <ul class="bcase-facts"><li>مستحضرات تجميل · مصر</li><li>شوبيفاي · عربي وإنجليزي</li><li>تصوير الكتالوج</li><li>عروض وتسعير</li></ul>
+            <a class="bcase-link" href="https://nevoracosmo.com" target="_blank" rel="noopener">nevoracosmo.com <span aria-hidden="true">←</span></a>
+          </div>
+          <figure class="media" data-slot="nevora">
+            <div class="media-ph"><span>Nevora</span><small>كتالوج · متجر · عرض</small></div>
+            <!-- drop media here: <img src="assets/nevora.jpg" alt=""> | <video src="assets/nevora.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv">
-          <div class="top"><h3>نيفورا كوزمو</h3><span class="tag">مستحضرات تجميل</span></div>
-          <p>براند عناية بالبشرة والعناية الشخصية بمتجر ثنائي اللغة عربي–إنجليزي: خط المنتجات، التصوير، التسعير، وعرض «اشتري اتنين والتالت هدية» من أوله لآخره.</p>
-          <div class="meta">مصر · nevoracosmo.com</div>
+
+        <article class="bcase rv" id="b-lumera-ar">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">٠٣</span><span class="bcase-tag">مالك</span></div>
+            <h3>لوميرا</h3>
+            <p>براند إضاءة: أباجورات مطبوعة ثلاثية الأبعاد وديكورية، وأباجورات أرضية وطاولة، أكثر من ١٠٠ منتج. أُعيد بناؤه كمتجر إنجليزي أولًا مع مبدّل عربي، وتصوير مربّع يخلّي شبكة المنتجات مستوية، ومراجعات مكتوبة منتج بمنتج.</p>
+            <ul class="bcase-facts"><li>إضاءة · مصر</li><li>أكثر من ١٠٠ منتج</li><li>إنجليزي أولًا ومبدّل عربي</li><li>متجر Easy Orders</li></ul>
+            <a class="bcase-link" href="https://lumeralighting.shop" target="_blank" rel="noopener">lumeralighting.shop <span aria-hidden="true">←</span></a>
+          </div>
+          <figure class="media" data-slot="lumera">
+            <div class="media-ph"><span>Lumera</span><small>المتجر · شبكة المنتجات</small></div>
+            <!-- drop media here: <img src="assets/lumera.jpg" alt=""> | <video src="assets/lumera.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv">
-          <div class="top"><h3>لوميرا</h3><span class="tag">إضاءة</span></div>
-          <p>براند إضاءة يبيع أباجورات مطبوعة ثلاثية الأبعاد وديكورية، أُعيد بناؤه كمتجر إنجليزي أولًا مع مبدّل عربي وكتالوج يتجاوز ١٠٠ منتج.</p>
-          <div class="meta">مصر · lumeralighting.shop</div>
+
+        <article class="bcase rv" id="b-flexroll-ar">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">٠٤</span><span class="bcase-tag">شريك مالك</span></div>
+            <h3>فليكس رول</h3>
+            <p>مصنع في العبور يخدم التجزئة: ورق باركود حراري، بكر كاشير وفوري، وبكر ريزن وواكس. بنيت حركة البيع للشركات حواليه: تسعير بالمساحة الفريق بيقتبس بيه، وإجراء عربون وتسليم، والسكريبت اللي بيشتغل بيه فريق البيع.</p>
+            <ul class="bcase-facts"><li>مصنع · العبور، مصر</li><li>باركود · بكر · ريبون</li><li>تسعير وتسليم للشركات</li><li>سكريبت فريق البيع</li></ul>
+            <a class="bcase-link" href="https://www.facebook.com/flexrollfactory" target="_blank" rel="noopener">Flex Roll Factory <span aria-hidden="true">←</span></a>
+          </div>
+          <figure class="media" data-slot="flexroll">
+            <div class="media-ph"><span>Flex Roll</span><small>المصنع · البكر</small></div>
+            <!-- drop media here: <img src="assets/flexroll.jpg" alt=""> | <video src="assets/flexroll.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
-        <article class="biz-card rv" style="grid-column:1/-1">
-          <div class="top"><h3>سند</h3><span class="tag">تحت الإنشاء</span></div>
-          <p>منصة تقسيط إسلامي للسيارات تربط المشتري وبائع السيارة وشركة التمويل، بهامش ثابت لكل مدة بدلًا من الفوايد — بدون شرط مقدم، وبدون غرامة تأخير. لوحات تحكم للمشتري والبائع والإدارة، بالعربي والإنجليزي.</p>
-          <div class="meta">٢٠٢٦ · منتج وتصميم وتنفيذ</div>
+
+        <article class="bcase rv" id="b-flexcode-ar">
+          <div class="bcase-copy">
+            <div class="bcase-top"><span class="bcase-num">٠٥</span><span class="bcase-tag">مؤسس</span></div>
+            <h3>فليكس كود</h3>
+            <p>استوديو ويب يبني مواقع ومتاجر — شوبيفاي وووردبريس وبرمجة خاصة — لشركات محتاجة واجهة تبيع مش بروشور. تصميم واستضافة ودومين وSEO ومنظومة التسويق في باكدج واحد.</p>
+            <ul class="bcase-facts"><li>مواقع ومتاجر</li><li>شوبيفاي · ووردبريس · برمجة خاصة</li><li>تصميم + استضافة + SEO</li></ul>
+            <a class="bcase-link" href="https://contact.flexcodey.site" target="_blank" rel="noopener">flexcodey.site <span aria-hidden="true">←</span></a>
+          </div>
+          <figure class="media" data-slot="flexcode">
+            <div class="media-ph"><span>Flex Code</span><small>بناء المتاجر</small></div>
+            <!-- drop media here: <img src="assets/flexcode.jpg" alt=""> | <video src="assets/flexcode.mp4" controls playsinline></video> | <iframe src="https://www.youtube.com/embed/ID" title="" allowfullscreen></iframe> -->
+          </figure>
         </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="gallery-ar">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="sec-num">٠٥ — إثبات</span>
+          <h2 class="sec-title">الشغل، <em>في شاشات</em>.</h2>
+        </div>
+        <p class="sec-intro">لوحات حسابات، ومتاجر، وتصوير منتجات، والإعلانات نفسها. الحيطة دي تتملى مع وصول المواد.</p>
+      </div>
+      <div class="gal">
+        <figure class="tile" data-slot="tile-٠١">
+          <div class="media-ph"><span>٠١</span><small>لوحة ميتا</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-٠٢">
+          <div class="media-ph"><span>٠٢</span><small>جوجل · Performance Max</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-٠٣">
+          <div class="media-ph"><span>٠٣</span><small>شوبيفاي · تحليلات</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-٠٤">
+          <div class="media-ph"><span>٠٤</span><small>Backyard-Sale · طلبات</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-٠٥">
+          <div class="media-ph"><span>٠٥</span><small>نيفورا · تصوير</small></div>
+        </figure>
+        <figure class="tile" data-slot="tile-٠٦">
+          <div class="media-ph"><span>٠٦</span><small>لوميرا · المتجر</small></div>
+        </figure>
+        <figure class="tile video" data-slot="tile-٠٧">
+          <div class="media-ph"><span>٠٧</span><small>كرياتيف إعلاني · فيديو</small></div>
+        </figure>
+        <figure class="tile video" data-slot="tile-٠٨">
+          <div class="media-ph"><span>٠٨</span><small>فيلم براند · فيديو</small></div>
+        </figure>
       </div>
     </div>
   </section>
@@ -835,7 +1055,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
     <div class="wrap">
       <div class="sec-head">
         <div>
-          <span class="sec-num">٠٥ — الأدوات</span>
+          <span class="sec-num">٠٦ — الأدوات</span>
           <h2 class="sec-title">ما <em>أعمل به</em>.</h2>
         </div>
         <p class="sec-intro">ما زلت أفتح الحسابات بنفسي. الاستراتيجية لا تساوي كثيرًا لو اللي بيحدد المزايدة لم يبنِ التتبع بيده.</p>
@@ -853,7 +1073,7 @@ footer .fwrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap
 
   <section class="block contact" id="contact-ar">
     <div class="wrap">
-      <span class="sec-num">٠٦ — تواصل</span>
+      <span class="sec-num">٠٧ — تواصل</span>
       <h2>لنضع رقمًا <em>للخطوة القادمة</em>.</h2>
       <div class="links">
         <a href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener"><span class="lab">لينكدإن</span><span class="val">/in/magedkamel</span></a>
