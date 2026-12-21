@@ -272,6 +272,20 @@ body.no-media .bcase .media{display:none}
 body.no-media .bcase{grid-template-columns:minmax(0,1fr)}
 body.no-media .bcase p{max-width:60ch}
 
+
+.bcase-featured{border-bottom:1px solid var(--line);padding-bottom:clamp(26px,3vw,40px)}
+.on-paper .bcase p{color:#37455C}
+.on-paper .bcase-tag{color:#5C6B80;border-color:rgba(10,22,40,.18)}
+.on-paper .bcase-facts li{color:#2B3A50;border-color:rgba(10,22,40,.16);background:rgba(255,255,255,.55)}
+.on-paper .pending{color:#5C6B80;border-top-color:rgba(10,22,40,.2)}
+
+.bcase-now{width:8px;height:8px;border-radius:50%;background:var(--orange);box-shadow:0 0 0 4px rgba(255,107,44,.18);display:inline-block}
+.bcase-featured h3{font-size:clamp(34px,4.2vw,58px)}
+.pending{margin-top:16px;font-size:12.5px;letter-spacing:.06em;color:#8C9CB2;border-top:1px dashed rgba(255,255,255,.22);padding-top:10px;max-width:46ch}
+.sec-note{margin-top:16px;font-size:14px;color:#6B7A90;max-width:48ch}
+.sec-note a{color:var(--ink);border-bottom:1px solid rgba(10,22,40,.3);padding-bottom:1px}
+.sec-note a:hover{border-color:var(--orange);color:var(--orange)}
+
 /* reveal */
 .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
@@ -349,8 +363,21 @@ body.no-media .bcase p{max-width:60ch}
           <span class="sec-num">01 — Selected work</span>
           <h2 class="sec-title">Numbers that <em>moved</em>.</h2>
         </div>
-        <p class="sec-intro">Six engagements, in the order they happened. Every figure below is one I reported while running the account — revenue, spend, orders or cost per result, not impressions.</p>
+        <div>
+          <p class="sec-intro">Six engagements, in the order they happened. Every figure below is one I reported while running the account — revenue, spend, orders or cost per result, not impressions.</p>
+          <p class="sec-note">The role-by-role breakdown behind them — accounts, channels and the numbers at each company — is on <a href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener">LinkedIn</a>.</p>
+        </div>
       </div>
+
+      <article class="bcase bcase-featured rv" id="work-shopee">
+        <div class="bcase-copy">
+          <div class="bcase-top"><span class="bcase-tag">Current role</span><span class="bcase-now" aria-hidden="true"></span></div>
+          <h3>Shopee</h3>
+          <p>Head of Digital Marketing at the largest e-commerce platform in Southeast Asia and Taiwan, and a leading platform in Brazil. Director level, inside the marketing department, in the seat since November 2022.</p>
+          <ul class="bcase-facts"><li>Since Nov 2022</li><li>Director level</li><li>E-commerce · SEA, Taiwan, Brazil</li><li>On-site</li></ul>
+          <p class="pending">Budget, markets and team scope for this role are being confirmed and will be added here.</p>
+        </div>
+      </article>
 
       <div class="cases">
         <article class="case rv">
@@ -791,8 +818,21 @@ body.no-media .bcase p{max-width:60ch}
           <span class="sec-num">٠١ — أعمال مختارة</span>
           <h2 class="sec-title">أرقام <em>تحرّكت</em>.</h2>
         </div>
-        <p class="sec-intro">ست تجارب مرتبة زمنيًا. كل رقم أدناه رقم أبلغت به وأنا ماسك الحساب: إيراد، إنفاق، طلبات، أو تكلفة نتيجة — وليس مشاهدات.</p>
+        <div>
+          <p class="sec-intro">ست تجارب مرتبة زمنيًا. كل رقم أدناه رقم أبلغت به وأنا ماسك الحساب: إيراد، إنفاق، طلبات، أو تكلفة نتيجة — وليس مشاهدات.</p>
+          <p class="sec-note">تفصيل كل دور على حدة — الحسابات والقنوات والأرقام في كل شركة — موجود على <a href="https://www.linkedin.com/in/magedkamel" target="_blank" rel="noopener">لينكدإن</a>.</p>
+        </div>
       </div>
+
+      <article class="bcase bcase-featured rv" id="work-shopee-ar">
+        <div class="bcase-copy">
+          <div class="bcase-top"><span class="bcase-tag">الدور الحالي</span><span class="bcase-now" aria-hidden="true"></span></div>
+          <h3>شوبي (Shopee)</h3>
+          <p>مدير التسويق الرقمي في أكبر منصة تجارة إلكترونية في جنوب شرق آسيا وتايوان، ومنصة رائدة في البرازيل. مستوى إداري داخل إدارة التسويق، في الدور منذ نوفمبر ٢٠٢٢.</p>
+          <ul class="bcase-facts"><li>منذ نوفمبر ٢٠٢٢</li><li>مستوى إداري</li><li>تجارة إلكترونية · جنوب شرق آسيا وتايوان والبرازيل</li><li>عمل من المقر</li></ul>
+          <p class="pending">الميزانية والأسواق وحجم الفريق لهذا الدور قيد التأكيد وستُضاف هنا.</p>
+        </div>
+      </article>
 
       <div class="cases">
         <article class="case rv">
