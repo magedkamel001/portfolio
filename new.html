@@ -117,6 +117,12 @@ h2.disp em{font-style:normal;color:var(--lime)}
 .tile.vid .ph{aspect-ratio:4/5;background:#000}
 .tile.vid video{width:100%;height:100%;object-fit:cover}
 .tile.vid figcaption{background:#0d0d0d;color:rgba(246,243,236,.7);border-top:1px solid rgba(255,255,255,.09)}
+.gal.vidgal{grid-template-columns:repeat(3,1fr)}
+.tile.vid .ph{position:relative}
+.tile.vid .ph img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.tile.vid a{display:block;color:inherit;text-decoration:none;height:100%}
+.tile.vid .play{position:absolute;right:10px;bottom:10px;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(0,0,0,.6);color:#fff;font-size:12px;border:1px solid rgba(255,255,255,.4)}
+.tile.vid .watch{display:block;margin-top:6px;color:var(--lime);font-size:9.5px;letter-spacing:.09em}
 .sub{font-family:"Archivo Black",sans-serif;font-size:15px;color:#fff;margin:44px 0 16px;text-transform:uppercase;letter-spacing:.02em}
 .sub:first-of-type{margin-top:0}
 .sub span{color:var(--lime)}
@@ -165,6 +171,7 @@ footer nav{gap:22px;font-size:12.5px}
   .sec-head{grid-template-columns:1fr;gap:22px;align-items:start}
   .cards,.svc,.biz{grid-template-columns:1fr 1fr}
   .gal{grid-template-columns:1fr 1fr}
+  .gal.vidgal{grid-template-columns:1fr 1fr}
   .nums{grid-template-columns:1fr 1fr;gap:32px 20px}
   .row{grid-template-columns:1fr;gap:8px}
   .cgrid{grid-template-columns:1fr}
@@ -176,6 +183,7 @@ footer nav{gap:22px;font-size:12.5px}
   .mnav{top:58px}
   .cards,.svc,.biz{grid-template-columns:1fr}
   .gal{grid-template-columns:1fr 1fr;gap:10px}
+  .gal.vidgal{grid-template-columns:1fr 1fr}
   .hd{height:64px}
   .mark{font-size:22px}
   .hero{padding:120px 0 70px}
@@ -404,7 +412,7 @@ footer nav{gap:22px;font-size:12.5px}
     </div>
 
     <h3 class="sub"><span>3 —</span> Video work</h3>
-    <div class="gal">
+    <div class="gal vidgal">
       <figure class="tile vid">
         <div class="ph"><video src="proof/v_ugc.mp4" poster="proof/p_ugc.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Upscaley UGC testimonial video"></video></div>
         <figcaption>Upscaley · UGC testimonial</figcaption>
@@ -416,6 +424,24 @@ footer nav{gap:22px;font-size:12.5px}
       <figure class="tile vid">
         <div class="ph"><video src="proof/v_ugc2.mp4" poster="proof/p_ugc2.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Upscaley product UGC video"></video></div>
         <figcaption>Upscaley · product UGC</figcaption>
+      </figure>
+      <figure class="tile vid">
+        <a href="https://www.facebook.com/nevoracosmo/videos/1713691277212733/" target="_blank" rel="noopener">
+          <div class="ph"><img src="proof/b_nevora.webp" alt="Nevora Cosmo customer review video, still frame" loading="lazy" width="720" height="900"><span class="play" aria-hidden="true">▶</span></div>
+          <figcaption>Nevora Cosmo · customer review, 1:59<span class="watch">Watch on Facebook ↗</span></figcaption>
+        </a>
+      </figure>
+      <figure class="tile vid">
+        <a href="https://www.facebook.com/flexcodey/videos/1150850070709687/" target="_blank" rel="noopener">
+          <div class="ph"><img src="proof/b_flexcode.webp" alt="Flex Code Shopify store promo video, still frame" loading="lazy" width="720" height="900"><span class="play" aria-hidden="true">▶</span></div>
+          <figcaption>Flex Code · Shopify store promo, 0:54<span class="watch">Watch on Facebook ↗</span></figcaption>
+        </a>
+      </figure>
+      <figure class="tile vid">
+        <a href="https://www.facebook.com/flexrollfactory/videos/1759044121841850/" target="_blank" rel="noopener">
+          <div class="ph"><img src="proof/b_flexroll.webp" alt="Flex Roll barcode label paper video, still frame" loading="lazy" width="720" height="900"><span class="play" aria-hidden="true">▶</span></div>
+          <figcaption>Flex Roll · barcode paper creative, 1:18<span class="watch">Watch on Facebook ↗</span></figcaption>
+        </a>
       </figure>
     </div>
   </div>
