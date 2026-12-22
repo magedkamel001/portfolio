@@ -62,8 +62,12 @@ section.blk{padding:104px 0}
 h2.disp{font-size:clamp(30px,4.6vw,54px);color:#fff;margin:14px 0 0}
 h2.disp em{font-style:normal;color:var(--lime)}
 .sec-head p{margin:0;color:var(--grey);font-size:15px;max-width:520px}
-.about{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:start}
+.about{display:grid;grid-template-columns:1.15fr .85fr;gap:52px;align-items:stretch}
 .about-copy{display:flex;flex-direction:column;max-width:600px}
+.about-facts{margin:auto 0 0;padding-top:34px}
+.about-facts div{display:flex;align-items:baseline;justify-content:space-between;gap:18px;border-top:1px solid var(--line);padding:13px 0}
+.about-facts dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--grey)}
+.about-facts dd{margin:0;font-size:14px;color:var(--paper)}
 .about-lede{margin:30px 0 0;color:rgba(246,243,236,.8);font-size:16px;max-width:52ch}
 .portrait{margin:0;position:relative}
 .portrait img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 32%;display:block;border-radius:14px}
@@ -177,6 +181,7 @@ footer nav{gap:22px;font-size:12.5px}
   .about{grid-template-columns:1fr;gap:28px}
   .about-copy{max-width:none}
   .about-lede{margin:22px 0 0;padding-top:0;max-width:none}
+  .about-facts{margin:24px 0 0;padding-top:0}
   .portrait img{aspect-ratio:4/5;object-position:50% 32%}
   .cards,.svc,.biz{grid-template-columns:1fr 1fr}
   .gal{grid-template-columns:1fr 1fr}
@@ -247,6 +252,11 @@ footer nav{gap:22px;font-size:12.5px}
         <span class="eyebrow">01 — About</span>
         <h2 class="disp">Performance marketer &amp;<br><em>e-commerce builder</em></h2>
         <p class="about-lede">I run paid media and e-commerce for retail, pharmacy and marketplace businesses. Thirteen years in it, most recently as Head of Digital Marketing, by way of Vodafone, Carter's, Al-Jawaher Pharmacies, Flextock and my own brands. I have led teams of 80+ people and worked multi-million budgets up to numbers I can show you.</p>
+        <dl class="about-facts">
+          <div><dt>Now</dt><dd>Head of Digital Marketing</dd></div>
+          <div><dt>Based</dt><dd>Cairo, Egypt</dd></div>
+          <div><dt>In the field</dt><dd>Thirteen years</dd></div>
+        </dl>
       </div>
       <figure class="portrait" id="portrait">
         <img src="proof/portrait.webp?v=3" alt="Maged Kamel" width="680" height="850">
