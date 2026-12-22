@@ -62,8 +62,11 @@ section.blk{padding:104px 0}
 h2.disp{font-size:clamp(30px,4.6vw,54px);color:#fff;margin:14px 0 0}
 h2.disp em{font-style:normal;color:var(--lime)}
 .sec-head p{margin:0;color:var(--grey);font-size:15px;max-width:520px}
-.portrait{margin:0 0 30px;max-width:340px}
-.portrait img{width:100%;height:auto;display:block;border-radius:14px}
+.about{display:grid;grid-template-columns:1.06fr .94fr;gap:56px;align-items:stretch}
+.about-copy{display:flex;flex-direction:column;max-width:600px}
+.about-lede{margin:auto 0 0;padding-top:44px;color:rgba(246,243,236,.8);font-size:16px;max-width:50ch}
+.portrait{margin:0;position:relative}
+.portrait img{width:100%;height:100%;max-height:640px;object-fit:cover;object-position:50% 30%;display:block;border-radius:14px}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .card{border-radius:14px;overflow:hidden;background:#111}
 .card .shot{aspect-ratio:16/10;overflow:hidden;background:#fff;border-bottom:1px solid rgba(0,0,0,.08)}
@@ -171,6 +174,10 @@ footer nav{gap:22px;font-size:12.5px}
   .mnav .mplate,.mnav .mpill{margin-top:16px;border-bottom:0;justify-content:center;text-align:center}
   .mnav .mpill{border:1px solid var(--lime);color:var(--lime);border-radius:10px;padding:14px;font-size:14px}
   .sec-head{grid-template-columns:1fr;gap:22px;align-items:start}
+  .about{grid-template-columns:1fr;gap:28px}
+  .about-copy{max-width:none}
+  .about-lede{margin:22px 0 0;padding-top:0;max-width:none}
+  .portrait img{max-height:none;aspect-ratio:4/5;object-position:50% 30%}
   .cards,.svc,.biz{grid-template-columns:1fr 1fr}
   .gal{grid-template-columns:1fr 1fr}
   .gal.vidgal{grid-template-columns:1fr 1fr}
@@ -235,17 +242,16 @@ footer nav{gap:22px;font-size:12.5px}
 
 <section class="blk" id="about">
   <div class="wrap">
-    <div class="sec-head">
-      <div>
+    <div class="about">
+      <div class="about-copy">
         <span class="eyebrow">01 — About</span>
         <h2 class="disp">Performance marketer &amp;<br><em>e-commerce builder</em></h2>
+        <p class="about-lede">I run paid media and e-commerce for retail, pharmacy and marketplace businesses. Thirteen years in it, most recently as Head of Digital Marketing, by way of Vodafone, Carter's, Al-Jawaher Pharmacies, Flextock and my own brands. I have led teams of 80+ people and worked multi-million budgets up to numbers I can show you.</p>
       </div>
-      <p>I run paid media and e-commerce for retail, pharmacy and marketplace businesses. Thirteen years in it, most recently as Head of Digital Marketing, by way of Vodafone, Carter's, Al-Jawaher Pharmacies, Flextock and my own brands. I have led teams of 80+ people and worked multi-million budgets up to numbers I can show you.</p>
+      <figure class="portrait" id="portrait">
+        <img src="proof/portrait.webp?v=3" alt="Maged Kamel" width="680" height="850">
+      </figure>
     </div>
-    <!-- portrait: LinkedIn profile photo, 400x400 -->
-    <figure class="portrait" id="portrait">
-      <img src="proof/portrait.webp?v=2" alt="Maged Kamel" width="680" height="850">
-    </figure>
     <div class="cards">
       <article class="card peach">
         <div class="shot"><img src="proof/gads-accounts.webp" alt="Google Ads account table for eight client accounts, November 2021 to January 2022, account names removed" width="1200" height="612"></div>
